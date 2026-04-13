@@ -1,0 +1,562 @@
+[
+  {
+    "id": 1,
+    "dimension": "Role",
+    "zh": {
+      "text": "当甲方的修改意见明显违背了建筑的美学比例时，我通常会：",
+      "options": [
+        { "text": "准备详细的案例和逻辑，努力说服甲方收回成命。", "score": 2 },
+        { "text": "视项目的性质和甲方的预算，决定要不要据理力争。", "score": 1 },
+        { "text": "迅速寻找折中方案，或者直接按要求改，先推进节点再说。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "When a client's requested change completely ruins the architectural proportions, I usually:",
+      "options": [
+        { "text": "Push back hard, prepping precedents to talk them out of it.", "score": 2 },
+        { "text": "Weigh it up based on the project scale and budget before deciding whether to argue.", "score": 1 },
+        { "text": "Find a quick compromise or just make the change to keep the project moving.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 2,
+    "dimension": "Role",
+    "zh": {
+      "text": "在项目复盘时，我更希望得到的评价是：",
+      "options": [
+        { "text": "“这个设计真的很有突破性/很惊艳。”", "score": 2 },
+        { "text": "“设计不错，而且各方诉求都照顾到了。”", "score": 1 },
+        { "text": "“这个项目推进得非常顺利，没出任何乱子。”", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "In a post-project debrief, the feedback I'd most love to hear is:",
+      "options": [
+        { "text": "\"This design is truly groundbreaking/stunning.\"", "score": 2 },
+        { "text": "\"Solid design, and it ticked all the boxes for the stakeholders.\"", "score": 1 },
+        { "text": "\"The project ran incredibly smoothly, no headaches on site.\"", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 3,
+    "dimension": "Role",
+    "zh": {
+      "text": "我认为一个“好建筑师”最核心的素养是：",
+      "options": [
+        { "text": "绝不妥协的审美底线和空间创造力。", "score": 2 },
+        { "text": "兼顾设计感与解决实际问题的能力。", "score": 1 },
+        { "text": "高效整合资源、把控风险并最终将图纸落地的能力。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "I believe the ultimate core trait of a \"good architect\" is:",
+      "options": [
+        { "text": "Uncompromising aesthetic standards and spatial creativity.", "score": 2 },
+        { "text": "The ability to balance design intent with practical problem-solving.", "score": 1 },
+        { "text": "Efficient coordination, risk management, and getting the drawings built.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 4,
+    "dimension": "Role",
+    "zh": {
+      "text": "遇到一个预算极低、条件苛刻的“鸡肋”项目，我的心态是：",
+      "options": [
+        { "text": "越是苛刻的条件，越能激发我做出反差感极强的设计。", "score": 2 },
+        { "text": "尽量在有限的时间内，给出一个不出错的及格方案。", "score": 1 },
+        { "text": "调取公司以前的成熟库套用，快速过审，绝不浪费多余精力。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "Handed a low-budget, highly constrained \"lemon\" of a project (like a remote amenity block), my mindset is:",
+      "options": [
+        { "text": "The tighter the constraints, the harder I push to create something unexpectedly brilliant.", "score": 2 },
+        { "text": "Do my best to produce a decent, error-free outcome within the tight timeframe.", "score": 1 },
+        { "text": "Copy-paste a standard detail library, get the DA/CC approved quickly, and don't waste extra energy.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 5,
+    "dimension": "Role",
+    "zh": {
+      "text": "在汇报方案时，我更倾向于：",
+      "options": [
+        { "text": "讲述灵感来源、场地精神和空间概念，试图打动对方。", "score": 2 },
+        { "text": "概念和造价/面积指标各占一半，平衡感性与理性。", "score": 1 },
+        { "text": "直奔主题，强调得房率、规范满足度和经济效益。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "When presenting a concept design to a client, I tend to lean heavily into:",
+      "options": [
+        { "text": "The narrative: site context, inspiration, and the spatial atmosphere to win them over.", "score": 2 },
+        { "text": "A 50/50 split between the design vision and the budget/yield metrics.", "score": 1 },
+        { "text": "Straight to the point: yield, NCC compliance, and commercial viability.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 6,
+    "dimension": "Role",
+    "zh": {
+      "text": "对于领导强加在方案里但我非常不认同的“元素”，我会：",
+      "options": [
+        { "text": "内心非常抗拒，排版时故意把它弱化或放在不显眼的地方。", "score": 2 },
+        { "text": "尝试优化这个元素，让它看起来不那么突兀。", "score": 1 },
+        { "text": "坦然接受，他拍板他负责，我只负责画出来。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "When a Director forces an element into my design that I strongly disagree with, I will:",
+      "options": [
+        { "text": "Resent it, and actively try to hide it or tone it down on the presentation boards.", "score": 2 },
+        { "text": "Try to refine and tweak the element so it doesn't look as out of place.", "score": 1 },
+        { "text": "Accept it. They're signing it off, I'm just documenting it.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 7,
+    "dimension": "Role",
+    "zh": {
+      "text": "我心底里其实更认同：",
+      "options": [
+        { "text": "建筑是一门受限的艺术，但本质还是艺术。", "score": 2 },
+        { "text": "建筑是艺术与技术的结合体。", "score": 1 },
+        { "text": "建筑是一项极其复杂的商业服务工程。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "Deep down, I truly believe that:",
+      "options": [
+        { "text": "Architecture is an art form, albeit one with constraints.", "score": 2 },
+        { "text": "Architecture is the intersection of art and technical engineering.", "score": 1 },
+        { "text": "Architecture is fundamentally a complex commercial service.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 8,
+    "dimension": "Focus",
+    "zh": {
+      "text": "接到新项目，我最先兴奋并愿意投入精力的部分是：",
+      "options": [
+        { "text": "寻找意向图、推敲体块穿插和立面肌理。", "score": 2 },
+        { "text": "结合体块，初步排布内部功能和流线。", "score": 1 },
+        { "text": "研究当地规划规范、计算容积率和退线。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "Kicking off a new project, the part I'm most eager to dive into is:",
+      "options": [
+        { "text": "Pulling precedent images, massing studies, and exploring facade articulation.", "score": 2 },
+        { "text": "Blocking out the massing while doing preliminary space planning and circulation.", "score": 1 },
+        { "text": "Reviewing the LEP/DCP, checking FSR (Floor Space Ratio), and setback controls.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 9,
+    "dimension": "Focus",
+    "zh": {
+      "text": "如果电脑桌面上只能留一个文件夹，我更可能留下：",
+      "options": [
+        { "text": "200GB的大师作品集、高级渲染素材和最新AI生成的灵感图。", "score": 2 },
+        { "text": "分类整理好的常用模型库和CAD平立剖模块。", "score": 1 },
+        { "text": "全套最新的建筑设计规范、防火规范和标准节点详图。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "If I could only keep one folder on my work server, it would be:",
+      "options": [
+        { "text": "200GB of starchitect monographs, high-res render assets, and Midjourney inspo.", "score": 2 },
+        { "text": "A neatly categorized library of Revit families and CAD blocks.", "score": 1 },
+        { "text": "The complete NCC (National Construction Code), Australian Standards, and standard detail sets.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 10,
+    "dimension": "Focus",
+    "zh": {
+      "text": "当我欣赏一栋建成建筑时，我第一眼最关注的是：",
+      "options": [
+        { "text": "它的光影氛围、空间形态以及带给我的情感冲击。", "score": 2 },
+        { "text": "它的整体造型与周边环境的关系、流线的合理性。", "score": 1 },
+        { "text": "它的材料交接细节、防水收口和设备管线的隐藏方式。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "When I look at a completed piece of architecture, the first thing I notice is:",
+      "options": [
+        { "text": "The play of light, the spatial sequence, and the emotional impact it has on me.", "score": 2 },
+        { "text": "How the overall form responds to its urban context and the logic of the circulation.", "score": 1 },
+        { "text": "The material junctions, the flashing details, and how well they hid the services.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 11,
+    "dimension": "Focus",
+    "zh": {
+      "text": "在团队协作中，我最怕被分配到的任务是：",
+      "options": [
+        { "text": "排查几十个地下室核心筒的防火门开启方向和楼梯净宽。", "score": 2 },
+        { "text": "整理全套的面积计算书和节能计算。", "score": 1 },
+        { "text": "从零开始凭空构思三个完全不同方向的外立面比选。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "Working in a team, the task I dread being assigned the most is:",
+      "options": [
+        { "text": "Checking door swings and fire stair egress widths across a massive basement plan.", "score": 2 },
+        { "text": "Compiling the area schedules and Section J (energy efficiency) compliance reports.", "score": 1 },
+        { "text": "Having to pull three completely different facade options out of thin air.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 12,
+    "dimension": "Focus",
+    "zh": {
+      "text": "对于“做效果图”和“画施工图”，我的态度是：",
+      "options": [
+        { "text": "效果图决定了项目的灵魂，施工图只是枯燥的翻译过程。", "score": 2 },
+        { "text": "两者都很重要，我希望能兼顾或者至少懂原理。", "score": 1 },
+        { "text": "施工图才是检验建筑师真功夫的唯一标准，效果图能外包就外包。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "My attitude towards \"Concept Renders\" vs \"Construction Documentation (CD)\" is:",
+      "options": [
+        { "text": "Renders capture the soul of the project; CD is just the boring translation process.", "score": 2 },
+        { "text": "Both are crucial. I want to be good at both, or at least understand the mechanics of both.", "score": 1 },
+        { "text": "CD is the only true test of an architect's skill. Renders can just be outsourced to a visualization studio.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 13,
+    "dimension": "Focus",
+    "zh": {
+      "text": "与结构、机电工程师沟通时，我通常的状态是：",
+      "options": [
+        { "text": "“这里不能加柱子！风管能不能再压扁一点？会破坏我的空间！”", "score": 2 },
+        { "text": "尽量在前期预留好空间，遇到冲突大家一起想折中方案。", "score": 1 },
+        { "text": "“没问题，柱子加哪？管线怎么走？我马上调平面配合你们。”", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "When coordinating with Structural or Services (MEP) engineers, my default mode is:",
+      "options": [
+        { "text": "\"You can't put a column there! Can we squash that duct? It's ruining my ceiling line!\"", "score": 2 },
+        { "text": "Pre-empting clashes early by allocating enough spatial zones, and workshopping compromises together.", "score": 1 },
+        { "text": "\"No worries, where do you need the column? How big is the riser? I'll adjust the floor plan now.\"", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 14,
+    "dimension": "Focus",
+    "zh": {
+      "text": "让我最有职业成就感的瞬间是：",
+      "options": [
+        { "text": "方案击中甲方，或者出了一张美到可以做电脑壁纸的渲染图。", "score": 2 },
+        { "text": "方案不仅好看，而且结构合理，造价可控。", "score": 1 },
+        { "text": "所有的图纸零差错通过审图中心，现场完美施工落地。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "My peak moment of professional satisfaction is when:",
+      "options": [
+        { "text": "A pitch blows the client's mind, or we produce a hero render so good I make it my desktop wallpaper.", "score": 2 },
+        { "text": "The design looks great, but is also structurally rational and comes in on budget.", "score": 1 },
+        { "text": "The CC (Construction Certificate) drawings are issued with zero RFI's from the builder, and the build is flawless.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 15,
+    "dimension": "Rhythm",
+    "zh": {
+      "text": "关于我的工作时间分配，最真实的写照是：",
+      "options": [
+        { "text": "极度不规律，有时白天摸鱼，半夜突然灵感爆发疯狂干活。", "score": 2 },
+        { "text": "基本按工作时间来，但到了交图前夕也能随时切换到爆肝模式。", "score": 1 },
+        { "text": "高度自律，上班时间极度专注，下班时间绝不碰电脑。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "The truest reflection of my work hours is:",
+      "options": [
+        { "text": "Highly erratic. I might coast during the day, then have a sudden burst of inspiration and work like crazy at midnight.", "score": 2 },
+        { "text": "Mostly 9-to-5, but I can easily switch gears into 'hustle mode' right before a major submission.", "score": 1 },
+        { "text": "Highly disciplined. I'm laser-focused during office hours, and I don't touch my laptop after logging off.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 16,
+    "dimension": "Rhythm",
+    "zh": {
+      "text": "下午五点，领导布置了一个非紧急但有点繁琐的优化任务，我会：",
+      "options": [
+        { "text": "觉得“反正在哪都是画”，干脆一鼓作气在公司加班弄完再走。", "score": 2 },
+        { "text": "评估一下工作量，能在一小时内搞定就搞定，否则明天再说。", "score": 1 },
+        { "text": "把它记在明天的To-Do List上，到点准时关机下班。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "It's 5 PM, and the Director drops a non-urgent but tedious markup on my desk. I will:",
+      "options": [
+        { "text": "Think \"I'm already in the zone,\" order dinner, and just smash it out tonight.", "score": 2 },
+        { "text": "Gauge the effort. If it takes less than an hour, I'll do it now; otherwise, it's a tomorrow problem.", "score": 1 },
+        { "text": "Add it to my To-Do list for tomorrow morning, shut down my PC, and leave on time.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 17,
+    "dimension": "Rhythm",
+    "zh": {
+      "text": "周末在家休息，突然想起方案里有个地方可以做得更好，我会：",
+      "options": [
+        { "text": "忍不住马上打开电脑，改好之后才觉得心里踏实。", "score": 2 },
+        { "text": "在手机备忘录里记下来，周一上班第一件事就是去改。", "score": 1 },
+        { "text": "强行把工作从脑子里赶走，周末绝不思考关于设计的任何事。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "Resting at home on a weekend, I suddenly realize a way to improve my current design. I will:",
+      "options": [
+        { "text": "Not be able to resist opening my laptop to fix it immediately so I can have peace of mind.", "score": 2 },
+        { "text": "Jot it down in my phone's notes app, making it my first task on Monday morning.", "score": 1 },
+        { "text": "Actively force work out of my head. Weekends are strictly for turning off the \"architect brain.\"", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 18,
+    "dimension": "Rhythm",
+    "zh": {
+      "text": "对于“Deadline（死线）”，我的感觉是：",
+      "options": [
+        { "text": "Deadline是第一生产力，不到最后一刻我永远觉得方案还能改。", "score": 2 },
+        { "text": "把它作为参考线，尽量按步骤推进。", "score": 1 },
+        { "text": "极其讨厌临近DDL的慌乱，我通常会提前把所有图纸打包好。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "My relationship with Deadlines is:",
+      "options": [
+        { "text": "Deadlines are the ultimate muse. Until the very last minute, I always feel the design can be tweaked.", "score": 2 },
+        { "text": "I use them as milestones to pace my workflow reasonably.", "score": 1 },
+        { "text": "I absolutely hate the last-minute scramble. I'm usually packed up and ready to issue the drawing set well in advance.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 19,
+    "dimension": "Rhythm",
+    "zh": {
+      "text": "我如何看待建筑行业的“加班文化”？",
+      "options": [
+        { "text": "设计是需要打磨的，追求完美必然需要额外的时间投入。", "score": 2 },
+        { "text": "偶尔为好项目加班可以接受，但常态化加班是管理有问题。", "score": 1 },
+        { "text": "坚决抵制，时间就是生命，效率低下或者无意义的内耗我绝不奉陪。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "My stance on the architecture industry's \"overtime culture\" is:",
+      "options": [
+        { "text": "Good design takes time to marinate. Seeking perfection naturally requires extra hours.", "score": 2 },
+        { "text": "I'll do it occasionally for a great project or a tight deadline, but chronic overtime points to bad management.", "score": 1 },
+        { "text": "Firmly against it. Time is precious; I don't tolerate inefficiency or pointless churn.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 20,
+    "dimension": "Rhythm",
+    "zh": {
+      "text": "在我的工作流中，最常出现的状态是：",
+      "options": [
+        { "text": "沉浸在某个局部细节里无法自拔，忘了时间。", "score": 2 },
+        { "text": "遇到卡壳的地方就先放一放，做别的部分。", "score": 1 },
+        { "text": "像流水线一样精准，画完平面画立面，做完这步做下一步。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "In my typical workflow, I often find myself:",
+      "options": [
+        { "text": "Falling down a rabbit hole hyper-fixating on a specific detail and losing track of time.", "score": 2 },
+        { "text": "Putting a pin in something if I get stuck, and moving on to resolve another area.", "score": 1 },
+        { "text": "Operating like a machine: plan done, elevations done, moving methodically from one stage to the next.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 21,
+    "dimension": "Rhythm",
+    "zh": {
+      "text": "如果可以自由选择工作模式，我更希望：",
+      "options": [
+        { "text": "完全弹性的工作制，不打卡，只看最终成果的质量。", "score": 2 },
+        { "text": "核心时间在岗，其余时间可以自由安排。", "score": 1 },
+        { "text": "极其稳定的朝九晚五，周末双休神圣不可侵犯。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "If I had total control over my working conditions, I'd choose:",
+      "options": [
+        { "text": "Complete flexibility. No timesheets, just judge me on the quality of the final design.", "score": 2 },
+        { "text": "Core office hours for collaboration, but the rest of the time is flexible.", "score": 1 },
+        { "text": "A rock-solid standard work week. Weekends and public holidays are sacred.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 22,
+    "dimension": "Mental",
+    "zh": {
+      "text": "辛辛苦苦画了三天的方案，甲方看了一眼说“还是用第一版吧”，我会：",
+      "options": [
+        { "text": "血压飙升，极度内耗，需要向同事大肆吐槽才能缓解愤怒。", "score": 2 },
+        { "text": "有点无奈，但也能理解，毕竟甲方付钱。", "score": 1 },
+        { "text": "毫无波澜，甚至有点庆幸不用再改了，熟练地把第一版发过去。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "After spending three solid days modeling a new option, the client looks at it and says, \"Let's just go with Option 1.\" I will:",
+      "options": [
+        { "text": "Spike in blood pressure. I need to relentlessly vent to my colleagues to calm down.", "score": 2 },
+        { "text": "Feel a bit defeated, but understand it. They're paying the bills, after all.", "score": 1 },
+        { "text": "Feel absolutely nothing. I'm actually relieved I don't have to amend anything. Attaches V1 to email.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 23,
+    "dimension": "Mental",
+    "zh": {
+      "text": "遇到极其无理的审图意见或者奇葩的甲方要求时，我的反应是：",
+      "options": [
+        { "text": "强烈的反击欲，在心里把对方骂了八百遍，甚至想直接辞职。", "score": 2 },
+        { "text": "尝试沟通，看能不能讲道理绕过去。", "score": 1 },
+        { "text": "情绪极其稳定：“好的，您说怎么改我就怎么改，我不带脑子。”", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "Faced with an absurd RFI from the Council certifier or a ridiculous client request, my reaction is:",
+      "options": [
+        { "text": "Intense urge to fight back. I'll mentally curse them out and momentarily contemplate quitting the profession.", "score": 2 },
+        { "text": "Try to get them on the phone to see if we can logically talk our way around it.", "score": 1 },
+        { "text": "Extremely stable mood: \"No worries, whatever you say. I will draft it blindly.\"", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 24,
+    "dimension": "Mental",
+    "zh": {
+      "text": "对于“建筑师”这个身份带给我的光环和落差，我通常觉得：",
+      "options": [
+        { "text": "经常感到迷茫和阵痛，对行业的衰退感到痛心和焦虑。", "score": 2 },
+        { "text": "曾经有过幻想，现在正在慢慢接受现实。", "score": 1 },
+        { "text": "这就是一份普通的谋生手段，不注入过多个人情感就不会受伤。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "Regarding the \"prestige\" vs. the \"reality\" of being an architect, I generally feel:",
+      "options": [
+        { "text": "Frequent disillusionment and frustration, deeply anxious about the state and devaluation of the profession.", "score": 2 },
+        { "text": "I used to wear rose-tinted glasses, but I'm slowly making peace with the reality of the industry.", "score": 1 },
+        { "text": "It's just a job that pays my rent. If you don't attach your ego to it, you don't get hurt.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 25,
+    "dimension": "Mental",
+    "zh": {
+      "text": "软件崩溃且发现半天没保存文件时，我的第一反应是：",
+      "options": [
+        { "text": "猛砸键盘，抱头痛哭，感觉今天这一天都毁了。", "score": 2 },
+        { "text": "叹一口大长气，喝口水冷静一下。", "score": 1 },
+        { "text": "立刻面无表情地打开软件重新画，情绪零波动。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "When Revit/Rhino suddenly crashes with a Fatal Error and I realize I haven't saved in hours, my immediate reaction is:",
+      "options": [
+        { "text": "Slam the desk, want to cry, and feel like my entire day is ruined.", "score": 2 },
+        { "text": "Let out a massive sigh, step away to make a coffee, and try to calm down.", "score": 1 },
+        { "text": "Emotionless. Immediately open up the Temp/Backup folder or just start redrawing without missing a beat.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 26,
+    "dimension": "Mental",
+    "zh": {
+      "text": "被领导当面批评设计做得“毫无逻辑、很丑”时，我会：",
+      "options": [
+        { "text": "觉得强烈的受挫，甚至怀疑自己的才华，下班后还在反复咀嚼这句话。", "score": 2 },
+        { "text": "虚心接受有用的建议，过滤掉情绪化的词汇。", "score": 1 },
+        { "text": "左耳进右耳出，“骂完没？骂完我回去接着画了。”", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "If a Director bluntly tells me my design is \"illogical and ugly\" to my face, I will:",
+      "options": [
+        { "text": "Take a massive hit to my ego, question my talent, and overthink the comment well into the night.", "score": 2 },
+        { "text": "Filter out the harsh tone and just try to extract the constructive feedback.", "score": 1 },
+        { "text": "Let it go in one ear and out the other. \"Are you done yelling? Cool, I'll go back to drafting.\"", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 27,
+    "dimension": "Mental",
+    "zh": {
+      "text": "听到同行拿了大奖或者接了惊世骇俗的大项目，我的内心活动是：",
+      "options": [
+        { "text": "强烈的好奇、羡慕，甚至夹杂着一点点嫉妒和自我怀疑。", "score": 2 },
+        { "text": "去看一眼图纸学习一下。", "score": 1 },
+        { "text": "“哦，挺好”，然后继续埋头画自己手里的公厕平面图。", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "Hearing that a peer just won a major AIA award or landed a massive iconic commission, my internal monologue is:",
+      "options": [
+        { "text": "Intense curiosity and awe, mixed with a healthy dose of envy and self-doubt.", "score": 2 },
+        { "text": " \"Good on them,\" and I'll probably go check out the floor plans to learn something.", "score": 1 },
+        { "text": "\"Oh, nice,\" before burying my head back into the amenity block details on my screen.", "score": 0 }
+      ]
+    }
+  },
+  {
+    "id": 28,
+    "dimension": "Mental",
+    "zh": {
+      "text": "坦白说，如果明天醒来中了彩票一千万，你还会做建筑设计吗？",
+      "options": [
+        { "text": "会，但我只做我自己真正想做的纯粹的设计，不伺候任何人！", "score": 2 },
+        { "text": "可能会自己开个小工作室，偶尔接点喜欢的项目。", "score": 1 },
+        { "text": "连夜提桶跑路，直接把CAD和SU从电脑里永久卸载！", "score": 0 }
+      ]
+    },
+    "en": {
+      "text": "Let's be honest: If you woke up tomorrow and won $10 million in the Lotto, would you still be an architect?",
+      "options": [
+        { "text": "Yes, but only doing pure, uncompromising passion projects. No more bowing to clients!", "score": 2 },
+        { "text": "Probably just set up a boutique studio and take on one or two nice residential jobs a year.", "score": 1 },
+        { "text": "I would delete AutoCAD, Revit, and Rhino from my computer tonight and never look back.", "score": 0 }
+      ]
+    }
+  }
+]

@@ -1,0 +1,402 @@
+{
+  "ACOE": {
+    "code": "ACOE",
+    "color": "#7C3AED",
+    "avatar": "https://storage.googleapis.com/abti_chararcters/1.%20%E7%87%83%E7%83%A7%E5%85%88%E9%94%8B%20(The%20Fiery%20Vanguard).png",
+    "zh": {
+      "name": "燃烧先锋",
+      "englishName": "The Fiery Vanguard",
+      "sketch": "拿命做设计的理想主义战士，情绪与灵感同频共振。",
+      "catchphrase": "“这个比例不对，整个空间的气韵就全毁了！”",
+      "features": "极具天赋且充满激情。遇到好项目能不眠不休，极度看重方案的“灵魂”。对庸俗的修改意见反应激烈，爱憎分明，是团队里的“灵感爆破手”。",
+      "percentage": "4%",
+      "advice": "概念主创、先锋事务所合伙人。",
+      "star": "扎哈·哈迪德 (Zaha Hadid)"
+    },
+    "en": {
+      "name": "The Fiery Vanguard",
+      "englishName": "Artist + Concept + Obsessive + Expressive",
+      "sketch": "A die-hard idealist who ties their emotional state directly to the design.",
+      "catchphrase": " \"If we compromise on this proportion, the entire spatial sequence is stuffed!\"",
+      "features": "Highly talented and incredibly passionate. Will happily pull all-nighters for a project with \"soul\". Reacts violently to cheap Value Management (VM) suggestions. They are the studio's designated design weapon.",
+      "percentage": "~4%",
+      "advice": "Design Lead, Boutique Studio Partner.",
+      "star": "Zaha Hadid"
+    }
+  },
+  "ACOZ": {
+    "code": "ACOZ",
+    "color": "#0EA5E9",
+    "avatar": "https://storage.googleapis.com/abti_chararcters/2.%20%E6%A6%82%E5%BF%B5%E8%A1%8C%E8%80%85%20(The%20Concept%20Pilgrim).png",
+    "zh": {
+      "name": "概念行者",
+      "englishName": "The Concept Pilgrim",
+      "sketch": "沉浸在自己精神世界里的修道者，外界的喧嚣与我无关。",
+      "catchphrase": "“空间本身会说话，不需要过多解释。”",
+      "features": "对纯粹的形态 and 空间逻辑有执念，能心如止水地推敲几十遍模型。方案被毙了也不恼，只会默默把最满意的版本收录进个人作品集。",
+      "percentage": "5%",
+      "advice": "方案研发、独立建筑师、学术研究。",
+      "star": "石上纯也 (Junya Ishigami)"
+    },
+    "en": {
+      "name": "The Concept Pilgrim",
+      "englishName": "Artist + Concept + Obsessive + Zen",
+      "sketch": "A monk residing in their own design universe, entirely unbothered by office noise.",
+      "catchphrase": "\"The massing speaks for itself; it doesn't need to be justified.\"",
+      "features": "Obsessed with pure form and spatial logic. Will tweak a Rhino model 50 times in total silence. If the client kills the scheme, they don't get mad—they just quietly save the pure version for their folio.",
+      "percentage": "~5%",
+      "advice": "Computational Designer, Sole Practitioner, Academic.",
+      "star": "Junya Ishigami"
+    }
+  },
+  "ACSE": {
+    "code": "ACSE",
+    "color": "#EAB308",
+    "avatar": "https://storage.googleapis.com/abti_chararcters/3.%20%E5%82%B2%E5%A8%87%E6%80%AA%E6%89%8D%20(The%20Proud%20Maverick).png",
+    "zh": {
+      "name": "傲娇怪才",
+      "englishName": "The Proud Maverick",
+      "sketch": "拥有顶级审美，但坚决拒绝内耗的高效创意人。",
+      "catchphrase": "“想法我已经给了，剩下的建模你们搞定。”",
+      "features": "思维极其敏捷，总能一针见血地提出惊艳的概念。但极度看重个人生活，时间一到立刻抽身。对平庸的配合团队会直言不讳地表达不满。",
+      "percentage": "3%",
+      "advice": "创意总监、设计顾问。",
+      "star": "弗兰克·盖里 (Frank Gehry)"
+    },
+    "en": {
+      "name": "The Proud Maverick",
+      "englishName": "Artist + Concept + Structured + Expressive",
+      "sketch": "Possesses top-tier aesthetics but absolutely refuses to do unpaid overtime.",
+      "catchphrase": "\"I've locked in the concept, get the grads to model the rest in Revit.\"",
+      "features": "Extremely sharp; always drops a killer concept effortlessly. However, they fiercely protect their personal life and log off exactly on time. They won't hesitate to bluntly call out mediocre consultants.",
+      "percentage": "~3%",
+      "advice": "Design Director, Design Consultant.",
+      "star": "Frank Gehry"
+    }
+  },
+  "ACSZ": {
+    "code": "ACSZ",
+    "color": "#6B7280",
+    "avatar": "https://storage.googleapis.com/abti_chararcters/4.%20%E5%93%B2%E5%AD%A6%E4%B8%BB%E5%88%9B%20(The%20Philosophical%20Master).png",
+    "zh": {
+      "name": "哲学主创",
+      "englishName": "The Philosophical Master",
+      "sketch": "用宏大叙事降维打击，内核极其稳定的思想家。",
+      "catchphrase": "“设计的本质，是对场地文脉的温和回应。”",
+      "features": "很少亲自熬夜画图，更喜欢通过草图和开会来输出价值观。无论项目多急，都能保持优雅的步调，靠几笔线条定下整个项目的基调。",
+      "percentage": "6%",
+      "advice": "事务所创始人、总建筑师。",
+      "star": "彼得·卒姆托 (Peter Zumthor)"
+    },
+    "en": {
+      "name": "The Philosophical Master",
+      "englishName": "Artist + Concept + Structured + Zen",
+      "sketch": "The big-picture thinker who drops philosophical bombs with a rock-solid core.",
+      "catchphrase": "\"The essence of this design is a gentle response to the site's topography and vernacular.\"",
+      "features": "Rarely touches a CAD program anymore. Prefers to set the vision through hand sketches and workshops. No matter how tight the DA deadline is, they maintain an elegant pace, setting the tone with a few strokes of a pen.",
+      "percentage": "~6%",
+      "advice": "Founding Partner, Studio Principal.",
+      "star": "Peter Zumthor"
+    }
+  },
+  "APOE": {
+    "code": "APOE",
+    "color": "#B91C1C",
+    "avatar": "https://storage.googleapis.com/abti_chararcters/5.%20%E7%BB%86%E8%8A%82%E7%8B%82%E9%AD%94%20(The%20Detail%20Maniac).png",
+    "zh": {
+      "name": "细节狂魔",
+      "englishName": "The Detail Maniac",
+      "sketch": "和2毫米误差死磕到底的强迫症患者。",
+      "catchphrase": "“这里的材料交接不能妥协！必须对缝！”",
+      "features": "把构造节点当成艺术品来做。哪怕是画机电管线也要排布得极具美感。经常因为现场施工达不到要求而在工地现场疯狂输出。",
+      "percentage": "8%",
+      "advice": "驻场建筑师、外立面把控专家、幕墙顾问。",
+      "star": "卡洛·斯卡帕 (Carlo Scarpa)"
+    },
+    "en": {
+      "name": "The Detail Maniac",
+      "englishName": "Artist + Pragmatic + Obsessive + Expressive",
+      "sketch": "The perfectionist ready to go to war over a 2mm tolerance.",
+      "catchphrase": "\"We are NOT compromising on this junction. Tell the builder it needs to align!\"",
+      "features": "Treats 1:5 construction details like high art. Will meticulously coordinate mechanical ducts just to keep the ceiling clean. Often found having a meltdown on site because the tradies didn't follow the drawings.",
+      "percentage": "~8%",
+      "advice": "Project Architect (Delivery), Facade Specialist.",
+      "star": "Carlo Scarpa"
+    }
+  },
+  "APOZ": {
+    "code": "APOZ",
+    "color": "#92400E",
+    "avatar": "https://storage.googleapis.com/abti_chararcters/6.%20%E9%BB%98%E9%BB%98%E5%8C%A0%E5%BF%83%20(The%20Silent%20Artisan).png",
+    "zh": {
+      "name": "默默匠心",
+      "englishName": "The Silent Artisan",
+      "sketch": "靠图纸说话的扫地僧，将落地视为最高信仰。",
+      "catchphrase": "“好设计是建出来的，不是吹出来的。”",
+      "features": "极度专注且靠谱。能在CAD的黑底白线中找到心流。外界的赞誉或批评都无法动摇他推敲每一个楼梯踏步的耐心。",
+      "percentage": "10%",
+      "advice": "技术总工、施工图负责人。",
+      "star": "伦佐·皮亚诺 (Renzo Piano)"
+    },
+    "en": {
+      "name": "The Silent Artisan",
+      "englishName": "Artist + Pragmatic + Obsessive + Zen",
+      "sketch": "The patron saint of CC documentation. Lets the drawings do the talking.",
+      "catchphrase": "\"Good architecture is built, not just rendered.\"",
+      "features": "Extremely focused and reliable. Finds a state of 'flow' in the black-and-white lines of CAD/Revit. Unfazed by praise or criticism, they just want to make sure the stair treads comply with the NCC.",
+      "percentage": "~10%",
+      "advice": "Technical Principal, Senior Project Architect.",
+      "star": "Renzo Piano"
+    }
+  },
+  "APSE": {
+    "code": "APSE",
+    "color": "#1E1B4B",
+    "avatar": "https://storage.googleapis.com/abti_chararcters/7.%20%E6%AF%92%E8%88%8C%E8%AF%84%E8%AE%BA%E5%AE%B6%20(The%20Sharp%20Critic).png",
+    "zh": {
+      "name": "毒舌评论家",
+      "englishName": "The Sharp Critic",
+      "sketch": "一眼看穿结构缺陷，效率极高但嘴巴极毒的“刺客”。",
+      "catchphrase": "“这柱子排得毫无逻辑，重画吧，不过我马上要下班了。”",
+      "features": "专业素养极高，绝不容忍图纸上的低级错误。他们能在短时间内找出最高效的落地解法，但如果合作方太蠢，他们会毫不留情地开启吐槽模式。",
+      "percentage": "7%",
+      "advice": "审图专家、项目品控合伙人。",
+      "star": "阿道夫·路斯 (Adolf Loos)"
+    },
+    "en": {
+      "name": "The Sharp Critic",
+      "englishName": "Artist + Pragmatic + Structured + Expressive",
+      "sketch": "Spots structural clashes instantly; highly efficient but brutally blunt.",
+      "catchphrase": "\"This column grid is an absolute dog's breakfast. Redraw it. Anyway, I'm going home.\"",
+      "features": "High technical proficiency with zero tolerance for sloppy drafting. They can find the smartest compliance workarounds quickly, but if a consultant asks a dumb question, they will roast them.",
+      "percentage": "~7%",
+      "advice": "QA/QC Reviewer, Delivery Associate.",
+      "star": "Adolf Loos"
+    }
+  },
+  "APSZ": {
+    "code": "APSZ",
+    "color": "#10B981",
+    "avatar": "https://storage.googleapis.com/abti_chararcters/8.%20%E5%85%BB%E7%94%9F%E8%BE%BE%E4%BA%BA%20(The%20Balanced%20Pro).png",
+    "zh": {
+      "name": "养生达人",
+      "englishName": "The Balanced Pro",
+      "sketch": "在追求品质与保护发际线之间找到完美平衡的智者。",
+      "catchphrase": "“规范以内，尽力而为；健康第一，细水长流。”",
+      "features": "绝不参与无意义的内卷，深知建筑是场马拉松。他们总能用最少的加班时间，交出高于行业平均水准、且绝对合规的优质图纸。",
+      "percentage": "9%",
+      "advice": "资深项目经理、技术标准制定者。",
+      "star": "诺曼·福斯特 (Norman Foster)"
+    },
+    "en": {
+      "name": "The Balanced Pro",
+      "englishName": "Artist + Pragmatic + Structured + Zen",
+      "sketch": "The wise master who perfectly balances design quality with their own mental health.",
+      "catchphrase": "\"It meets the BCA, it meets the brief. Tools down, see you Monday.\"",
+      "features": "Refuses to participate in toxic grind culture. Knows that architecture is a marathon. Consistently issues high-quality, fully compliant drawing sets with minimal fuss and zero unpaid overtime.",
+      "percentage": "~9%",
+      "advice": "Senior Project Manager, Practice Manager.",
+      "star": "Norman Foster"
+    }
+  },
+  "TCOE": {
+    "code": "TCOE",
+    "color": "#A855F7",
+    "avatar": "https://storage.googleapis.com/abti_chararcters/9.%20%E8%A7%86%E8%A7%89%E6%9E%81%E5%AE%A2%20(The%20Visual%20Geek).png",
+    "zh": {
+      "name": "视觉极客",
+      "englishName": "The Visual Geek",
+      "sketch": "为了拿下项目，不惜一切代价拉满视觉冲击力的提案狂人。",
+      "catchphrase": "“这张图必须给我渲到爆炸！今晚谁都不准走！”",
+      "features": "目标导向极强，熟知如何用炫酷的概念和效果图去拿捏甲方。虽然经常抱怨高强度的修改，但一到关键竞标节点，战斗力呈指数级爆发。",
+      "percentage": "7%",
+      "advice": "竞标组核心、商业策划总监。",
+      "star": "比亚克·英格斯 (Bjarke Ingels - BIG)"
+    },
+    "en": {
+      "name": "The Visual Geek",
+      "englishName": "Tactician + Concept + Obsessive + Expressive",
+      "sketch": "The pitch-winning render machine who will do whatever it takes to win the job.",
+      "catchphrase": "\"Push this Enscape render to the absolute limit! Nobody goes home until we nail the mood!\"",
+      "features": "Highly goal-oriented. Knows exactly what kind of eye-candy will win over a developer or a design comp. Complains constantly about client changes, but goes into absolute beast mode when the deadline hits.",
+      "percentage": "~7%",
+      "advice": "Competitions Lead, Visualisation Director.",
+      "star": "Bjarke Ingels (BIG)"
+    }
+  },
+  "TCOZ": {
+    "code": "TCOZ",
+    "color": "#3B82F6",
+    "avatar": "https://storage.googleapis.com/abti_chararcters/10.%20AI%E4%BD%BF%E5%BE%92%20(The%20AI%20Apostle).png",
+    "zh": {
+      "name": "AI使徒",
+      "englishName": "The AI Apostle",
+      "sketch": "参数化与AI的忠实信徒，用算法解决一切主观审美的技术流。",
+      "catchphrase": "“Midjourney跑了100版，甲方总能挑中一个。”",
+      "features": "不再执着于手绘推敲，而是热衷于编写代码和提示词。将设计视作数据的输入与输出，面对甲方的奇葩需求，只需轻点鼠标，心如止水。",
+      "percentage": "5%",
+      "advice": "参数化设计师、AI辅助设计专员。",
+      "star": "帕特里克·舒马赫 (Patrik Schumacher)"
+    },
+    "en": {
+      "name": "The AI Apostle",
+      "englishName": "Tactician + Concept + Obsessive + Zen",
+      "sketch": "The parametric believer who uses data and algorithms to bypass subjective aesthetics.",
+      "catchphrase": "\"I just ran 100 iterations through Midjourney. The client is bound to pick one.\"",
+      "features": "Has abandoned butter paper for visual scripting and prompts. Treats design simply as inputs and outputs. Completely unfazed by ridiculous client demands—they just tweak the parameters and let the computer do the work.",
+      "percentage": "~5%",
+      "advice": "Computational Designer, BIM Innovator.",
+      "star": "Patrik Schumacher"
+    }
+  },
+  "TCSE": {
+    "code": "TCSE",
+    "color": "#F97316",
+    "avatar": "https://storage.googleapis.com/abti_chararcters/11.%20%E5%8F%99%E4%BA%8B%E7%8E%A9%E5%AE%B6%20(The%20Pitch%20Master).png",
+    "zh": {
+      "name": "叙事玩家",
+      "englishName": "The Pitch Master",
+      "sketch": "懂汇报、懂包装、更懂如何按时下班的职场聪明人。",
+      "catchphrase": "“不用重做，我加几页PPT包装一下概念，明天照样过。”",
+      "features": "极具情商和演讲魅力，能把七分的设计吹出十分的效果。排斥低效的反复画图，善于用策略和沟通技巧掌控项目进度。",
+      "percentage": "8%",
+      "advice": "前期主创、商务拓展、项目汇报人。",
+      "star": "托马斯·赫斯维克 (Thomas Heatherwick)"
+    },
+    "en": {
+      "name": "The Pitch Master",
+      "englishName": "Tactician + Concept + Structured + Expressive",
+      "sketch": "Knows how to talk the talk, package a scheme, and get out of the office on time.",
+      "catchphrase": "\"Don't remodel it. I'll just throw together a killer InDesign deck to sell the narrative. It'll get up.\"",
+      "features": "High EQ and incredible presentation skills. Can make an average scheme sound like a masterpiece. Hates tedious drafting and relies on strategy and smooth talking to control the project timeline.",
+      "percentage": "~8%",
+      "advice": "Front-End Lead, Business Development, Client Liaison.",
+      "star": "Thomas Heatherwick"
+    }
+  },
+  "TCSZ": {
+    "code": "TCSZ",
+    "color": "#94A3B8",
+    "avatar": "https://storage.googleapis.com/abti_chararcters/12.%20%E6%95%8F%E6%8D%B7%E7%8E%A9%E5%AE%B6%20(The%20Agile%20Adapter).png",
+    "zh": {
+      "name": "敏捷玩家",
+      "englishName": "The Agile Adapter",
+      "sketch": "拥有海量模型库，擅长排列组合的“模块化”大师。",
+      "catchphrase": "“调上个月那个商业街的模型改一下，下午交稿。”",
+      "features": "深谙商业设计的套路，大脑里装满了解题公式。能极其精准地预判甲方的底线，用最经济的精力产出最恰如其分的概念，到点光速下班。",
+      "percentage": "9%",
+      "advice": "商业地产主笔、标准化研发。",
+      "star": "各大商业地产设计院合伙人"
+    },
+    "en": {
+      "name": "The Agile Adapter",
+      "englishName": "Tactician + Concept + Structured + Zen",
+      "sketch": "The master of the modular library. Why design from scratch when you can copy-paste?",
+      "catchphrase": "\"Just grab the core from the Macquarie Park job and tweak it. We'll issue it by 3.\"",
+      "features": "Understands developer math perfectly. Has a mental library of standard layouts. Knows exactly what the client's bottom line is and delivers the most viable scheme with minimum effort.",
+      "percentage": "~9%",
+      "advice": "Commercial/Mixed-Use Lead, Feasibility Expert.",
+      "star": "The Directors of any major Commercial Firm"
+    }
+  },
+  "TPOE": {
+    "code": "TPOE",
+    "color": "#EAB308",
+    "avatar": "https://storage.googleapis.com/abti_chararcters/13.%20%E6%94%BB%E5%9D%9A%E6%88%98%E5%A3%AB%20(The%20Frontline%20Warrior).png",
+    "zh": {
+      "name": "攻坚战士",
+      "englishName": "The Frontline Warrior",
+      "sketch": "游走在规范边缘，与消防、结构、甲方三方博弈的狠人。",
+      "catchphrase": "“防火分区超了5个平方！这谁画的？！我去跟审图中心吵！”",
+      "features": "建筑圈真正的特种兵。为了保住得房率和关键节点，愿意通宵算面积。性格火爆，执行力极强，是任何复杂项目最可靠的推进器。",
+      "percentage": "7%",
+      "advice": "项目经理 (PM)、大型公建项目负责人。",
+      "star": "奋战在一线的优秀建筑大拿"
+    },
+    "en": {
+      "name": "The Frontline Warrior",
+      "englishName": "Tactician + Pragmatic + Obsessive + Expressive",
+      "sketch": "The industry's special forces. Constantly at war with certifiers, engineers, and yield requirements.",
+      "catchphrase": "\"We are over the FSR limit by 5 squares! Who modeled this?! I'm calling the planner!\"",
+      "features": "Will stay up until 2 AM tweaking the GFA schedule to save the yield. Highly strung and aggressive when needed, but they are the most reliable engine for getting a complex project approved.",
+      "percentage": "~7%",
+      "advice": "Project Manager (PM), Lead Architect (Large Scale Commercial).",
+      "star": "The unsung heroes delivering major projects"
+    }
+  },
+  "TPOZ": {
+    "code": "TPOZ",
+    "color": "#4B5563",
+    "avatar": "https://storage.googleapis.com/abti_chararcters/14.%20%E8%90%BD%E5%9C%B0%E6%8E%A8%E5%9C%9F%E6%9C%BA%20(The%20Implementation%20Bulldozer).png",
+    "zh": {
+      "name": "落地推土机",
+      "englishName": "The Implementation Bulldozer",
+      "sketch": "情绪零波动，遇山开山、遇水搭桥的硬核执行者。",
+      "catchphrase": "“有问题就解决问题，抱怨有什么用？”",
+      "features": "极其务实。图纸改得再面目全非，也能迅速理清逻辑重新排布。他们看待项目就像在解一道复杂的数学题，享受解开死结的过程。",
+      "percentage": "6%",
+      "advice": "EPC项目总负责、资深建筑师。",
+      "star": "安藤忠雄 (Tadao Ando)"
+    },
+    "en": {
+      "name": "The Implementation Bulldozer",
+      "englishName": "Tactician + Pragmatic + Obsessive + Zen",
+      "sketch": "Emotionless execution. You put a wall up, they draft straight through it.",
+      "catchphrase": "\"It's an RFI, just answer it. Whinging about the builder won't pour the slab.\"",
+      "features": "Supremely pragmatic. Even if a design gets butchered by Value Management, they quickly untangle the mess and rationally re-document it. Problem-solving is their sport.",
+      "percentage": "~6%",
+      "advice": "EPC (Engineering, Procurement, Construction) Lead, Senior Delivery Architect.",
+      "star": "Tadao Ando"
+    }
+  },
+  "TPSE": {
+    "code": "TPSE",
+    "color": "#EF4444",
+    "avatar": "https://storage.googleapis.com/abti_chararcters/15.%20%E6%9E%81%E9%99%90%E6%95%91%E7%81%AB%E5%91%98%20(The%20Deadline%20Firefighter).png",
+    "zh": {
+      "name": "极限救火员",
+      "englishName": "The Deadline Firefighter",
+      "sketch": "平时看破红尘，一到死线前就能爆发惊人潜力的救场王。",
+      "catchphrase": "“还有两小时截标！别管效果了，图面合规马上导PDF出图！”",
+      "features": "极度理性，深知“完成比完美更重要”。对冗长的流程极度不耐烦，但只要交给他任务，总能在最后一秒卡点提交无硬伤的图纸。",
+      "percentage": "8%",
+      "advice": "施工图骨干、专项问题攻关组。",
+      "star": "关键先生/女士"
+    },
+    "en": {
+      "name": "The Deadline Firefighter",
+      "englishName": "Tactician + Pragmatic + Structured + Expressive",
+      "sketch": "Usually cynical about the process, but turns into a superhero 2 hours before a tender issue.",
+      "catchphrase": "\"Tender closes in two hours! Forget the lineweights, just make sure it's compliant and batch print the PDFs!\"",
+      "features": "Hyper-rational. Deeply understands that \"done is better than perfect.\" Has zero patience for long meetings, but always manages to issue a defect-free set right on the wire.",
+      "percentage": "~8%",
+      "advice": "Documentation Lead, Project Trouble-shooter.",
+      "star": "The \"Fixer\" in every architectural practice"
+    }
+  },
+  "TPSZ": {
+    "code": "TPSZ",
+    "color": "#78350F",
+    "avatar": "https://storage.googleapis.com/abti_chararcters/16.%E5%85%AD%E8%BE%B9%E5%BD%A2%E6%88%98%E5%A3%AB%20(The%20Hexagon%20Warrior).png",
+    "zh": {
+      "name": "六边形战士",
+      "englishName": "The Hexagon Warrior",
+      "sketch": "不显山不露水，但能完美控盘一切流程的行业基石。",
+      "catchphrase": "“今日事今日毕，按合同节点推进，不要节外生枝。”",
+      "features": "极其成熟的职业精神。没有艺术家那种难以捉摸的脾气，也没有极端熬夜的坏习惯。沟通、画图、协调全方位及格，是老板最安心的底牌。",
+      "percentage": "8%",
+      "advice": "综合甲级设计院总工、全过程咨询专家。",
+      "star": "SOM 建筑事务所的大合伙人们"
+    },
+    "en": {
+      "name": "The Hexagon Warrior",
+      "englishName": "Tactician + Pragmatic + Structured + Zen",
+      "sketch": "The quiet achiever who flawlessly manages the entire procurement process without breaking a sweat.",
+      "catchphrase": "\"Stick to the deliverables. If it's not in the fee proposal, it's a variation.\"",
+      "features": "Peak professionalism. No artistic tantrums, no toxic all-nighters. Excellent at coordination, drafting, and contract administration. They are the ultimate safety net for any Director.",
+      "percentage": "~8%",
+      "advice": "Managing Principal, Contract Administrator.",
+      "star": "The Senior Partners at SOM"
+    }
+  }
+}
